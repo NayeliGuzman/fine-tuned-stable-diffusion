@@ -1,4 +1,4 @@
-
+"""
 Module Name: data_ingestion.py
 Description: Step 1.This data ingestion module takes raw image data from a folder 
 and prepares then saves it for the data preprocessing stage.
