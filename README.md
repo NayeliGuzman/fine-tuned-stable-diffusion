@@ -31,7 +31,7 @@ Place your metadata.csv file here <br>
 
 ## Data Ingestion Layer
 
-**Location:** `data-ingestion/`
+**Location:** `data_ingestion/`
 
 **Purpose:** Open a local folder of artwork images (mixed file types, check each file, and convert everything to one consistent image format. Artwork image files should be in the format `<title of the artwork>.ext` (e.g. "Portrait of Gatillo.png").
 
