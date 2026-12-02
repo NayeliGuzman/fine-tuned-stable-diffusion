@@ -1,0 +1,29 @@
+# Secrets
+.env
+*.key
+
+#Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+
+#Mac
+.DS_Store
+
+#Large data and model files
+raw_artwork/
+artwork_formatted/
+*.csv
+*.jsonl
+*.xlsx
+conversion_records.json
+artwork_formatted/
+artwork_preprocessed/
+fine_tune_lora_v2.ipynb
+
+size_log.txt
+Firme Coding notebooks/
+.ipynb
+
