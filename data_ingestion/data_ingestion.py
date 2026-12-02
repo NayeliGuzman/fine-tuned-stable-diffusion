@@ -28,7 +28,7 @@ from pillow_heif import register_heif_opener
 register_heif_opener()
 import json
 
-SOURCE_DIR = "raw artwork"
+SOURCE_DIR = "raw_artwork"
 OUTPUT_DIR = "artwork_formatted"
 OUTPUT_FORMAT = 'JPEG'
 OUTPUT_EXT = '.jpg'
