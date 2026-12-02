@@ -9,15 +9,18 @@ This project is now used as part of the AI Building and Machine Learning Foundat
 ```
 fine-tuned-diffusion-model/
 ├── data_ingestion/
-│   └── raw_artwork 
+│   └── raw_artwork/ 
+        └── <Your image files here>
+│   └──captioning_metadata/ 
+│      └── metadata.py   
+│      └── metadata.csv 
 │   └── data_ingestion.py
 ├── data_preprocessing/    
-│   └── data_preprocessing.py
-├── captioning_metadata/   
-│   └── metadata.py   
-│   └── metadata.csv   
+│   └── data_preprocessing.py 
 ├── training/   
-│   └── copy_dataset_local.py  
+│   └── copy_dataset_local.py
+|   └── artwork_preprocessed 
+|       └── <Your final training data will appear here> 
 └──          
 ```
 ## Gather your artworks and metadata
